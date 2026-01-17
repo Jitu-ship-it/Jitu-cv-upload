@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jitu Barua | Portfolio CV</title>
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f4f6fb;
+      color:#1a1a1a;
+      line-height:1.6;
+    }
+
+    .page{
+      max-width: 950px;
+      margin: 22px auto;
+      background:#fff;
+      border:1px solid #e6e6e6;
+      border-radius:14px;
+      overflow:hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    }
+
+    /* Top Banner */
+    .banner{
+      padding:22px 22px 18px;
+      background: linear-gradient(135deg,#0f172a,#1e3a8a);
+      color:#fff;
+    }
+
+    .top{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+
+    .name{
+      margin:0;
+      font-size:34px;
+      letter-spacing:.4px;
+    }
+
+    .tag{
+      margin:6px 0 0;
+      opacity:.9;
+      font-size:14px;
+    }
+
+    .avatar{
+      width:130px;
+      height:130px;
+      border-radius:14px;
+      object-fit:cover;
+      border:3px solid rgba(255,255,255,.7);
+      background:#0b1222;
+    }
+
+    /* Quick Info Chips */
+    .chips{
+      margin-top:14px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+    .chip{
+      background:rgba(255,255,255,.14);
+      border:1px solid rgba(255,255,255,.25);
+      padding:7px 10px;
+      border-radius:999px;
+      font-size:13px;
+    }
+    .chip a{
+      color:#fff;
+      text-decoration:none;
+      border-bottom:1px dotted rgba(255,255,255,.7);
+    }
+
+    /* Content */
+    .content{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:18px;
+      padding:22px;
+    }
+
+    .card{
+      background:#fff;
+      border:1px solid #e8e8ef;
+      border-radius:12px;
+      padding:16px;
+    }
+
+    h2{
+      margin:0 0 10px;
+      font-size:18px;
+      color:#0f172a;
+    }
+
+    ul{
+      margin:0;
+      padding-left:18px;
+    }
+
+    .muted{
+      color:#555;
+      font-size:14px;
+      margin:0;
+    }
+
+    .footer{
+      padding:14px 22px;
+      border-top:1px solid #eaeaf2;
+      text-align:center;
+      font-size:13px;
+      color:#444;
+      background:#fafbff;
+    }
+
+    .btnTop{
+      display:inline-block;
+      margin-top:6px;
+      color:#1e3a8a;
+      text-decoration:none;
+      border-bottom:1px solid #1e3a8a;
+    }
+
+    /* Responsive */
+    @media(max-width:760px){
+      .content{ grid-template-columns:1fr; }
+      .name{ font-size:28px; }
+      .avatar{ width:120px; height:120px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page" id="top">
+
+    <!-- HEADER / BANNER -->
+    <div class="banner">
+      <div class="top">
+        <div>
+          <h1 class="name">Jitu Barua</h1>
+          <p class="tag">Personal CV • Chittagong, Bangladesh</p>
+
+          <div class="chips">
+            <div class="chip"><b>Email:</b> <a href="mailto:bjitu6923@gmail.com">bjitu6923@gmail.com</a></div>
+            <div class="chip"><b>Phone:</b> 01407144741</div>
+            <div class="chip"><b>Town:</b> Chittagong</div>
+          </div>
+        </div>
+
+        <!-- PROFILE IMAGE (put image file in same folder) -->
+        <img
+          class="avatar"
+          src="jitu.jpeg"
+          alt="Jitu Barua"
+        />
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+      <div class="card">
+        <h2>About</h2>
+        <p class="muted">
+          Hello! I’m <b>Jitu Barua</b> from <b>Chittagong</b>. This is my basic CV-style portfolio.
+          I am motivated to learn new skills, improve myself, and build a strong career.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <ul>
+          <li><b>Email:</b> bjitu6923@gmail.com</li>
+          <li><b>Phone:</b> 01407144741</li>
+          <li><b>Town:</b> Chittagong</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Family Information</h2>
+        <ul>
+          <li><b>Father:</b> Piplu Barua</li>
+          <li><b>Mother:</b> Shapy Barua</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Education</h2>
+        <ul>
+          <li>
+            <b>HSC:</b> Hajera Taju Degree College
+          </li>
+          <li>
+            <b>SSC:</b> Jaisthapura Ramoni Mohan High School
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      © 2024 Jitu Barua — All Rights Reserved<br />
+      <a class="btnTop" href="#top">Back to Top</a>
+    </div>
+
+  </div>
+</body>
+</html>
